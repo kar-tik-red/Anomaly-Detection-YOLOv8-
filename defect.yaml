@@ -1,0 +1,7 @@
+# defect.yaml
+train: /Users/sharingan/Desktop/Mvproject/images/train
+val: /Users/sharingan/Desktop/Mvproject/images/val
+
+nc: 1  # Number of classes (defect)
+
+names: ['defect']
